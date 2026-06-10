@@ -1,14 +1,14 @@
 
 package sistemdemogit;
 
-
 public class SistemDemoGit {
-
-    
+ 
     public static void main(String[] args) {
-        public static void main(String[] args) {
-       System.out.println("Sistema V1.0 - Base");
+        
+        public static void main(String[] args) {      
+        }
+       System.out.println("Sistema V1.0 - Base"); 
+    
           System.out.println("Login efetuado com sucesso");
     }
     
-}
