@@ -1,17 +1,14 @@
 
 package sistemdemogit;
 
-/**
- *
- * @author 469178
- */
 public class SistemDemoGit {
-
-    /**
-     * @param args the command line arguments
-     */
+ 
     public static void main(String[] args) {
-        // TODO code application logic here
+        
+        public static void main(String[] args) {      
+        }
+       System.out.println("Sistema V1.0 - Base"); 
+    
+          System.out.println("Login efetuado com sucesso");
     }
     
-}
